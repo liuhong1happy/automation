@@ -21,7 +21,7 @@ set -euo pipefail
 
 SERVER="${OPS_SERVER:-https://automation.17ued.top}"
 NAME=""
-VERSION="${OPS_RUNNER_VERSION:-0.2.1}"
+VERSION="${OPS_RUNNER_VERSION:-0.2.2}"
 FROM_REPO=""
 START=1
 FORCE=0
