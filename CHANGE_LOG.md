@@ -20,6 +20,23 @@
 - 发布记录（预览/已发布、继续发布、搜索、删除）；MCP 只读工具与 Agent 查询/编排路由。
 - 终端：Tauri IPC 桌面 UI、站点按绑定整理、Meta Business Suite 站点、runner 0.1.7–0.1.9 可靠性修复。
 
+## 终端历史版本 v0.1.2 – v0.1.11（2026-11-28 ~ 2026-12-04）
+
+早期终端版本此前只在 Release 页面写了一句话，完整说明已补到 `releases/v0.1.x.md`：
+
+| 版本 | 日期 | 摘要 | 说明 |
+|---|---|---|---|
+| v0.1.11 | 2026-12-04 | 站点按站点整理、绑定只来自实际登录、登录态按域名记录 | [releases/v0.1.11.md](releases/v0.1.11.md) |
+| v0.1.10 | 2026-12-04 | `ops-runner ui` 自动下载并打开桌面应用，失败回退浏览器 | [releases/v0.1.10.md](releases/v0.1.10.md) |
+| v0.1.9 | 2026-12-02 | LaunchAgent 更新后改用 `launchctl kickstart -k` 重启 | [releases/v0.1.9.md](releases/v0.1.9.md) |
+| v0.1.8 | 2026-12-02 | run start/complete 上报失败自动重试 | [releases/v0.1.8.md](releases/v0.1.8.md) |
+| v0.1.7 | 2026-12-02 | 自动更新后显式重启服务（KeepAlive / Restart=always） | [releases/v0.1.7.md](releases/v0.1.7.md) |
+| v0.1.6 | 2026-12-01 | 服务端 `runner.update` 下发更新命令通道 | [releases/v0.1.6.md](releases/v0.1.6.md) |
+| v0.1.5 | 2026-12-01 | 心跳上报版本与 CPU/GPU/内存/磁盘指标；`trustedLedger` | [releases/v0.1.5.md](releases/v0.1.5.md) |
+| v0.1.4 | 2026-11-28 | `ops-runner update` 完成后自动重启服务 | [releases/v0.1.4.md](releases/v0.1.4.md) |
+| v0.1.3 | 2026-11-28 | 默认在 `~/ops-sidecar` 找 sidecar；更新进度与 600s 超时 | [releases/v0.1.3.md](releases/v0.1.3.md) |
+| v0.1.2 | 2026-11-28 | doctor 检查、register --start、每小时自更新、一键安装脚本 | [releases/v0.1.2.md](releases/v0.1.2.md) |
+
 ## v0.1.1 — 2026-11-22
 
 **新增方案（文档，未开发）**
